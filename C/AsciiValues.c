@@ -7,7 +7,7 @@ int main()
 {
 	int i;
 
-	for(i=33;i<126;i++)
+	for(i=33;i<=126;i++)
 	{
 		printf("%d: %c\n", i, i);	
 	}
