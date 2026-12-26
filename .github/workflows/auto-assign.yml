@@ -48,7 +48,7 @@ jobs:
           script: |
             const { issue, comment, action } = context.payload
             if (action !== 'created' || issue.pull_request || comment.user.type !== 'User' ||
-                comment.body.trim() !== '/claim') return
+                !/^\/claim(?:[ \t]*\r?\n|$)/i.test(comment.body.trim())) return
 
             const user = comment.user.login
             const api = github.rest.issues
