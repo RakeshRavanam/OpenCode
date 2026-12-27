@@ -4,7 +4,7 @@
 Nrange = int(input("Enter upto which number you want prime numbers: "))
 
 if Nrange < 0:
-    print("Negative numbers not supported")
+    print("invalid limit")
     exit()
 
 i = 2
