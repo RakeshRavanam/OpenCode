@@ -3,7 +3,9 @@
 
 # Taking the range from the user:
 Nrange = int(input("Enter upto which number you want prime numbers: "))
-
+if Nrange<0 :
+    print("negative numbers not supported")
+    exit()
 i = 2
 print(f"The Prime Numbers upto {Nrange} are: ", end = '')
 while i <= Nrange:
